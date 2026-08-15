@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>80th Independence Day | India 🇮🇳</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <nav class="navbar">
+        <div class="logo">
+            🇮🇳 <span>India 80</span>
+        </div>
+
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#values">Values</a></li>
+            <li><a href="#celebrate">Celebrate</a></li>
+        </ul>
+
+        <button class="menu-btn" onclick="toggleMenu()">☰</button>
+    </nav>
+
+
+    <!-- HERO SECTION -->
+    <section id="home" class="hero">
+
+        <div class="sky">
+            <div class="cloud cloud1"></div>
+            <div class="cloud cloud2"></div>
+            <div class="cloud cloud3"></div>
+        </div>
+
+        <!-- Flying Birds -->
+        <div class="birds">🕊️ 🕊️ 🕊️</div>
+
+        <div class="hero-content">
+
+            <p class="small-title">15 AUGUST 2026</p>
+
+            <h1>
+                Happy <span>80th</span>
+                <br>
+                Independence Day
+            </h1>
+
+            <p class="subtitle">
+                Celebrating 80 years of freedom, unity, courage and pride.
+            </p>
+
+            <!-- Ashoka Chakra -->
+            <div class="chakra">☸</div>
+
+            <h2>🇮🇳 जय हिन्द 🇮🇳</h2>
+
+            <a href="#about" class="btn">Explore India ↓</a>
+
+        </div>
+
+        <!-- Tricolor Wave -->
+        <div class="tricolor-wave">
+            <div class="saffron"></div>
+            <div class="white"></div>
+            <div class="green"></div>
+        </div>
+
+    </section>
+
+
+    <!-- COUNTDOWN -->
+    <section class="countdown-section">
+
+        <h2>Celebrating 80 Years of Freedom</h2>
+
+        <div class="countdown">
+
+            <div class="time-box">
+                <span id="days">00</span>
+                <small>Days</small>
+            </div>
+
+            <div class="time-box">
+                <span id="hours">00</span>
+                <small>Hours</small>
+            </div>
+
+            <div class="time-box">
+                <span id="minutes">00</span>
+                <small>Minutes</small>
+            </div>
+
+            <div class="time-box">
+                <span id="seconds">00</span>
+                <small>Seconds</small>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ABOUT -->
+    <section id="about" class="section">
+
+        <div class="section-title">
+            <p>OUR NATION</p>
+            <h2>80 Years of <span>Freedom</span></h2>
+        </div>
+
+        <div class="about-container">
+
+            <div class="about-text">
+
+                <h3>🇮🇳 A Journey of Freedom</h3>
+
+                <p>
+                    India's Independence Day is celebrated every year on
+                    15 August. It marks India's independence from British
+                    rule in 1947.
+                </p>
+
+                <p>
+                    The day reminds us of the sacrifices made by freedom
+                    fighters and inspires every citizen to contribute
+                    towards a stronger and better India.
+                </p>
+
+                <p class="quote">
+                    "Freedom is not just a right, it is a responsibility."
+                </p>
+
+            </div>
+
+            <div class="india-card">
+
+                <div class="india-map">
+                    🇮🇳
+                </div>
+
+                <h3>ONE NATION</h3>
+                <p>One India • One Pride</p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- VALUES -->
+    <section id="values" class="values-section">
+
+        <div class="section-title">
+            <p>OUR STRENGTH</p>
+            <h2>Values of <span>India</span></h2>
+        </div>
+
+        <div class="cards">
+
+            <div class="card">
+                <div class="icon">🤝</div>
+                <h3>Unity</h3>
+                <p>
+                    Different cultures, languages and traditions,
+                    but one united India.
+                </p>
+            </div>
+
+            <div class="card">
+                <div class="icon">❤️</div>
+                <h3>Patriotism</h3>
+                <p>
+                    Love and respect for our nation and the people
+                    who built its future.
+                </p>
+            </div>
+
+            <div class="card">
+                <div class="icon">🚀</div>
+                <h3>Progress</h3>
+                <p>
+                    Building a modern, innovative and stronger India
+                    for future generations.
+                </p>
+            </div>
+
+            <div class="card">
+                <div class="icon">🕊️</div>
+                <h3>Peace</h3>
+                <p>
+                    Promoting harmony, equality and peace among
+                    all communities.
+                </p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- CELEBRATION -->
+    <section id="celebrate" class="celebrate">
+
+        <div class="celebrate-content">
+
+            <div class="firework">✨</div>
+
+            <h1>🇮🇳 Proud to be Indian 🇮🇳</h1>
+
+            <p>
+                Let us celebrate our freedom, honour our heroes,
+                and build a brighter tomorrow.
+            </p>
+
+            <button onclick="showMessage()" class="celebrate-btn">
+                Celebrate Independence Day 🎉
+            </button>
+
+            <div id="message"></div>
+
+        </div>
+
+    </section>
+
+
+    <!-- FOOTER -->
+    <footer>
+
+        <div class="footer-flag">
+            🇮🇳
+        </div>
+
+        <h2>Jai Hind ❤️</h2>
+
+        <p>
+            Happy 80th Independence Day
+        </p>
+
+        <p class="copyright">
+            Made with ❤️ for India | 15 August 2026
+        </p>
+
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>

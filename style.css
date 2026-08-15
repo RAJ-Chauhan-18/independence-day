@@ -1,0 +1,666 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    color: #222;
+    background: #fff;
+    overflow-x: hidden;
+}
+
+/* ================= NAVBAR ================= */
+
+.navbar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    padding: 18px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: rgba(255,255,255,0.95);
+    backdrop-filter: blur(10px);
+    z-index: 1000;
+    box-shadow: 0 2px 15px rgba(0,0,0,0.08);
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: bold;
+}
+
+.logo span {
+    background: linear-gradient(
+        to right,
+        #ff9933,
+        #222,
+        #138808
+    );
+
+    -webkit-background-clip: text;
+    color: transparent;
+}
+
+.nav-links {
+    display: flex;
+    gap: 35px;
+    list-style: none;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #222;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: #ff6600;
+}
+
+.menu-btn {
+    display: none;
+    border: none;
+    background: none;
+    font-size: 28px;
+    cursor: pointer;
+}
+
+
+/* ================= HERO ================= */
+
+.hero {
+    min-height: 100vh;
+    position: relative;
+    overflow: hidden;
+
+    background:
+        linear-gradient(
+            to bottom,
+            #ff9933 0%,
+            #ff9933 33%,
+            #ffffff 33%,
+            #ffffff 66%,
+            #138808 66%,
+            #138808 100%
+        );
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.hero::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+
+    background:
+        radial-gradient(circle at center,
+        rgba(255,255,255,0.7),
+        transparent 45%);
+}
+
+.hero-content {
+    position: relative;
+    z-index: 3;
+    margin-top: 50px;
+    animation: fadeUp 1.2s ease;
+}
+
+.small-title {
+    font-weight: bold;
+    letter-spacing: 5px;
+    font-size: 15px;
+}
+
+.hero h1 {
+    font-size: clamp(45px, 7vw, 90px);
+    margin: 20px 0;
+    line-height: 1.05;
+    color: #111;
+}
+
+.hero h1 span {
+    color: #ff6600;
+}
+
+.subtitle {
+    font-size: 20px;
+    max-width: 700px;
+    margin: auto;
+}
+
+.chakra {
+    font-size: 100px;
+    color: #000080;
+    margin: 20px;
+    animation: rotateChakra 8s linear infinite;
+}
+
+.hero h2 {
+    font-size: 32px;
+    margin-bottom: 25px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 15px 35px;
+    border-radius: 50px;
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+
+    background: linear-gradient(
+        90deg,
+        #ff6600,
+        #138808
+    );
+
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+
+    transition: 0.3s;
+}
+
+.btn:hover {
+    transform: translateY(-5px);
+}
+
+
+/* ================= CLOUDS ================= */
+
+.cloud {
+    position: absolute;
+    background: rgba(255,255,255,0.7);
+    width: 180px;
+    height: 60px;
+    border-radius: 50px;
+    z-index: 1;
+}
+
+.cloud::before,
+.cloud::after {
+    content: "";
+    position: absolute;
+    background: white;
+    border-radius: 50%;
+}
+
+.cloud::before {
+    width: 80px;
+    height: 80px;
+    top: -40px;
+    left: 30px;
+}
+
+.cloud::after {
+    width: 100px;
+    height: 100px;
+    top: -50px;
+    right: 20px;
+}
+
+.cloud1 {
+    top: 20%;
+    left: -200px;
+    animation: cloudMove 25s linear infinite;
+}
+
+.cloud2 {
+    top: 35%;
+    left: -250px;
+    transform: scale(0.7);
+    animation: cloudMove 35s linear infinite;
+}
+
+.cloud3 {
+    top: 12%;
+    left: -300px;
+    transform: scale(0.5);
+    animation: cloudMove 45s linear infinite;
+}
+
+
+/* ================= BIRDS ================= */
+
+.birds {
+    position: absolute;
+    top: 20%;
+    left: -200px;
+    font-size: 30px;
+    letter-spacing: 20px;
+    animation: birdsMove 18s linear infinite;
+    z-index: 2;
+}
+
+
+/* ================= TRICOLOR WAVE ================= */
+
+.tricolor-wave {
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+    height: 80px;
+}
+
+.tricolor-wave div {
+    height: 33.33%;
+}
+
+.saffron {
+    background: #ff9933;
+}
+
+.white {
+    background: white;
+}
+
+.green {
+    background: #138808;
+}
+
+
+/* ================= COUNTDOWN ================= */
+
+.countdown-section {
+    text-align: center;
+    padding: 80px 7%;
+    background: #111;
+    color: white;
+}
+
+.countdown-section h2 {
+    font-size: 35px;
+    margin-bottom: 40px;
+}
+
+.countdown {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.time-box {
+    width: 130px;
+    padding: 25px 10px;
+    border-radius: 15px;
+    background: #222;
+    border-top: 5px solid #ff9933;
+    border-bottom: 5px solid #138808;
+}
+
+.time-box span {
+    display: block;
+    font-size: 40px;
+    font-weight: bold;
+}
+
+.time-box small {
+    font-size: 15px;
+}
+
+
+/* ================= SECTIONS ================= */
+
+.section {
+    padding: 100px 8%;
+}
+
+.section-title {
+    text-align: center;
+    margin-bottom: 60px;
+}
+
+.section-title p {
+    color: #ff6600;
+    font-weight: bold;
+    letter-spacing: 3px;
+}
+
+.section-title h2 {
+    font-size: 45px;
+    margin-top: 10px;
+}
+
+.section-title span {
+    color: #138808;
+}
+
+
+/* ================= ABOUT ================= */
+
+.about-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 60px;
+    align-items: center;
+}
+
+.about-text h3 {
+    font-size: 30px;
+    margin-bottom: 20px;
+}
+
+.about-text p {
+    font-size: 18px;
+    line-height: 1.8;
+    margin-bottom: 20px;
+}
+
+.quote {
+    font-weight: bold;
+    color: #ff6600;
+}
+
+.india-card {
+    text-align: center;
+    padding: 60px 30px;
+
+    border-radius: 30px;
+
+    background:
+        linear-gradient(
+            135deg,
+            #ff9933,
+            white,
+            #138808
+        );
+
+    box-shadow: 0 20px 50px rgba(0,0,0,0.15);
+}
+
+.india-map {
+    font-size: 150px;
+    animation: float 3s ease-in-out infinite;
+}
+
+.india-card h3 {
+    font-size: 30px;
+}
+
+
+/* ================= VALUES ================= */
+
+.values-section {
+    padding: 100px 8%;
+    background: #f7f7f7;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+}
+
+.card {
+    background: white;
+    padding: 35px 25px;
+    border-radius: 20px;
+    text-align: center;
+
+    box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+
+    transition: 0.4s;
+}
+
+.card:hover {
+    transform: translateY(-12px);
+}
+
+.icon {
+    font-size: 55px;
+    margin-bottom: 20px;
+}
+
+.card h3 {
+    font-size: 25px;
+    margin-bottom: 15px;
+}
+
+.card p {
+    line-height: 1.6;
+    color: #555;
+}
+
+
+/* ================= CELEBRATE ================= */
+
+.celebrate {
+    min-height: 600px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    text-align: center;
+
+    background:
+        linear-gradient(
+            135deg,
+            #ff9933,
+            white 50%,
+            #138808
+        );
+}
+
+.celebrate-content {
+    max-width: 800px;
+    padding: 30px;
+}
+
+.firework {
+    font-size: 70px;
+    animation: firework 1.5s infinite alternate;
+}
+
+.celebrate h1 {
+    font-size: 55px;
+    margin: 20px 0;
+}
+
+.celebrate p {
+    font-size: 20px;
+    margin-bottom: 30px;
+}
+
+.celebrate-btn {
+    border: none;
+    padding: 18px 35px;
+    border-radius: 50px;
+    background: #111;
+    color: white;
+    font-size: 17px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.celebrate-btn:hover {
+    transform: scale(1.08);
+}
+
+#message {
+    margin-top: 30px;
+    font-size: 28px;
+    font-weight: bold;
+}
+
+
+/* ================= FOOTER ================= */
+
+footer {
+    text-align: center;
+    padding: 50px 20px;
+    background: #111;
+    color: white;
+}
+
+.footer-flag {
+    font-size: 60px;
+}
+
+footer h2 {
+    font-size: 35px;
+    margin: 10px;
+}
+
+.copyright {
+    margin-top: 20px;
+    color: #aaa;
+}
+
+
+/* ================= ANIMATIONS ================= */
+
+@keyframes rotateChakra {
+    from {
+        transform: rotate(0deg);
+    }
+
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(40px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes cloudMove {
+    from {
+        left: -300px;
+    }
+
+    to {
+        left: 110%;
+    }
+}
+
+@keyframes birdsMove {
+    from {
+        left: -200px;
+    }
+
+    to {
+        left: 110%;
+    }
+}
+
+@keyframes float {
+    0%, 100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-20px);
+    }
+}
+
+@keyframes firework {
+    from {
+        transform: scale(1);
+    }
+
+    to {
+        transform: scale(1.3);
+    }
+}
+
+
+/* ================= MOBILE ================= */
+
+@media (max-width: 900px) {
+
+    .nav-links {
+        position: absolute;
+        top: 70px;
+        right: -100%;
+        width: 220px;
+
+        flex-direction: column;
+        gap: 0;
+
+        background: white;
+        padding: 20px;
+
+        transition: 0.4s;
+    }
+
+    .nav-links.active {
+        right: 0;
+    }
+
+    .nav-links li {
+        padding: 15px;
+    }
+
+    .menu-btn {
+        display: block;
+    }
+
+    .about-container {
+        grid-template-columns: 1fr;
+    }
+
+    .cards {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .hero h1 {
+        font-size: 50px;
+    }
+}
+
+@media (max-width: 600px) {
+
+    .cards {
+        grid-template-columns: 1fr;
+    }
+
+    .countdown {
+        gap: 10px;
+    }
+
+    .time-box {
+        width: 110px;
+    }
+
+    .hero h1 {
+        font-size: 42px;
+    }
+
+    .subtitle {
+        font-size: 16px;
+        padding: 0 20px;
+    }
+
+    .chakra {
+        font-size: 75px;
+    }
+
+    .section-title h2 {
+        font-size: 35px;
+    }
+
+    .celebrate h1 {
+        font-size: 38px;
+    }
+}
